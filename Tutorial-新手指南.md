@@ -275,4 +275,4 @@ The role the player plays is him/herself, that is to say, the basic attributes a
 
 尽管《Life 2.0》玩家所处的现实世界构成了游戏世界观的很大一部分，但真相是，《Life 2.0》的世界处在奥德莫斯（Odems）和卡尔莫斯（Chaoms）古神的永恒之战（The Eternal War）中，关于永恒之战，人类的了解非常有限，本篇新手教程暂且不展开叙述。永恒之战对游戏进程的影响是微妙的，其机制也只有在玩家达到一定熟练度之后才解锁。
 
-详见
+详见[永恒之战](https://github.com/BreakthroughABC/Life2.0/wiki/%E6%B0%B8%E6%81%92%E4%B9%8B%E6%88%98-The-Eternal-War)
