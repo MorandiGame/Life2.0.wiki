@@ -1,22 +1,15 @@
-Welcome, this tutorial introduces to you the unique game system of *Life 2.0*, after reading it,  you should be well-prepared to create your first character and start playing.
-
 欢迎，这篇指南将为你简要讲解 《Life 2.0》独特的游戏系统，阅读完本篇你应该能顺利创建出第一个角色并开始游戏。
-
-As the first 3A game developed by Morandi Gamestudio, *Life 2.0* differs from traditional RPG in several ways. First, the character controlled by the player is the player him/herself, needless to say, the open world environment within which the game operates is therefore deeply integrated with our real world. The second major charactereristic concerns gameplay. In *Life 2.0*, all advances of the storyline , resolution to events and delicate feedbacks to players' action are done through self-imposed, written dialogue trees whose branching depends on objective status checks (refered as "four-state system"). As a result, a smooth running of the game requires a genuine and careful observation by the protagonist him/herself. In addition, the challenges, rewards, and even the mechanics of the game leave plenty of rooms for the players to modify. Each player is encouraged to explore a unique game experience that works best for him/her.
 
 作为Morandi游戏工作室开发的第一款3A游戏，《Life 2.0》与传统的RPG有几点不同。首先，玩家控制的角色正是玩家自己，也就是说，游戏所构建的开放世界环境是与我们身处的真实世界紧密联系的。其次，《Life 2.0》中的剧情推进，事件解决和对玩家行动的系统反馈都是玩家通过和自己进行文字对话来实现的，而对话的走向由客观的状态检定来决定（游戏中称为四态系统）。这样一来，游戏的顺利运行就要求玩家对自己进行真诚而细致的观察。另外，游戏中的挑战，任务设定和奖赏，甚至游戏机制本身，都是高度自由化并且可自定义的，我们鼓励玩家去探索最适合自己的游戏体验。
 
-(The design of *Life 2.0* is heavily inspired by *Disco Elysium,* to which we owe a great debt)
-
 （Life 2.0的设计很大程度上受到《极乐迪斯科》的影响，在此致谢）
 
-# Creating Character 创建人物
+# 创建人物
 
-The role the player plays is him/herself, that is to say, the basic attributes and initial state of the character are largely inherited from the "Life 1.0" account, however, the subsequent growth of the player with regard to different skill trees and personalities (four-state system), is completely a choice by agency . So when the game starts, the first thing players have to do is to set their basic attributes according to the account information of "Life 1.0"
 
 玩家所扮演的角色正是自己，也就是说，人物的基本属性和初始状态很大程度上继承自《Life 1.0》账号，而玩家后续在不同技能树和性格（四态系统）上的成长，却是完全自主决定的。所以游戏开始时，玩家要做的第一件事就是根据《Life 1.0》的账号信息，设置好自己的基本属性。
 
-## Four-State System 四态系统
+## 四态系统
 
 你的人物拥有四项状态，每项状态下属有几项技能，这些技能涉及到玩家在相应状态域的主观能动性，优势程度，经验积累等等。概括来说，技能就是你的人物擅长抑或是不擅长什么。从另一个角度而言，技能决定了在你探索《Life 2.0》时会发生什么样的故事。
 
